@@ -4,13 +4,283 @@
     "weekday": "Monday",
     "iso": "2026-11-30",
     "full": "Nov 30, 2026",
-    "title": "No new posts today.",
-    "preview": "No new SAP blog posts were published since the last check.",
-    "reads": "—",
-    "posts": 0,
-    "tags": [],
+    "title": "18 new SAP blog posts today.",
+    "preview": "18 new SAP blog posts today.",
+    "reads": "82 min",
+    "posts": 18,
+    "tags": [
+      "Business Data Cloud",
+      "Analytics Cloud",
+      "SAC Planning",
+      "Datasphere",
+      "SAC Modeling"
+    ],
     "highlights": [],
-    "sections": []
+    "sections": [
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "My SAP Analytics Cloud Q4 2026 Reading List",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/my-sap-analytics-cloud-q4-2026-reading-list/ba-p/14528945",
+            "author": "kpsauer",
+            "date_published": "2026-11-27",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 1,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "SAP Business Data Cloud: Transforming Enterprise Data into Intelligent Business Decisions",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-business-data-cloud-transforming-enterprise-data-into-intelligent/ba-p/14529979",
+            "author": "sraji2486",
+            "date_published": "2026-11-26",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning",
+              "SAP Analytics Cloud, data modeling",
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "SAP BDC and Snowflake: Three Integration Paths — Which One Is Right for You?",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-bdc-and-snowflake-three-integration-paths-which-one-is-right-for-you/ba-p/14503808",
+            "author": "Chikaraneha",
+            "date_published": "2026-11-25",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": [
+          {
+            "title": "The practitioner's case for SAP Business Data Cloud",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/the-practitioner-s-case-for-sap-business-data-cloud/ba-p/14529709",
+            "author": "Corrie",
+            "date_published": "2026-11-25",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Top 5 reasons large enterprises are turning to SAP Business Data Cloud for data management",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/top-5-reasons-large-enterprises-are-turning-to-sap-business-data-cloud-for/ba-p/14528330",
+            "author": "Corrie",
+            "date_published": "2026-11-23",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "SAP Business Data Cloud and Datasphere News in October",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/sap-business-data-cloud-and-datasphere-news-in-october/ba-p/14524405",
+            "author": "kpsauer",
+            "date_published": "2026-11-18",
+            "matching_tags": [
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "SAP BDC – Object Size Manager in Stories: Guided Path to a Leaner Story",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/sap-bdc-object-size-manager-in-stories-guided-path-to-a-leaner-story/ba-p/14522439",
+            "author": "thomas_fery",
+            "date_published": "2026-11-16",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "SAP BDC - Performance Recommendations on Save: Proactive Guidance for Story Creators",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/sap-bdc-performance-recommendations-on-save-proactive-guidance-for-story/ba-p/14522423",
+            "author": "thomas_fery",
+            "date_published": "2026-11-16",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Did You Know? An SAP BDC Series | Season 1, Episode 5 | SAP Datasphere HANA Cockpit & DB Explorer",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/did-you-know-an-sap-bdc-series-season-1-episode-5-sap-datasphere-hana/ba-p/14521579",
+            "author": "JoseChicas",
+            "date_published": "2026-11-13",
+            "matching_tags": [
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 1,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Provisioning of SAP BDC Connect for Google BigQuery",
+            "url": "https://community.sap.com/t5/data-and-analytics-blog-posts/provisioning-of-sap-bdc-connect-for-google-bigquery/ba-p/14515916",
+            "author": "gvglupita",
+            "date_published": "2026-11-04",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-analyticsblog-board",
+            "board_name": "Data and Analytics Blog Posts"
+          }
+        ]
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "Create Time Dependent Dimension with Multiple Time Dependent Sources",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/create-time-dependent-dimension-with-multiple-time-dependent-sources/ba-p/14528910",
+            "author": "vineet_gupta3",
+            "date_published": "2026-11-25",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Time Travel in SAP Datasphere: \"Time-Dependent\" Is Not \"Historical Truth\"",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/time-travel-in-sap-datasphere-quot-time-dependent-quot-is-not-quot/ba-p/14527010",
+            "author": "Tano_B",
+            "date_published": "2026-11-23",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Version Dimension Exposure and Semantics in Seamless Planning and SAP Datasphere",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/version-dimension-exposure-and-semantics-in-seamless-planning-and-sap/ba-p/14521408",
+            "author": "Max_Gander",
+            "date_published": "2026-11-19",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning",
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "Understanding and Managing Delta Subscriptions in SAP Analytics Cloud",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/understanding-and-managing-delta-subscriptions-in-sap-analytics-cloud/ba-p/14530959",
+            "author": "jamiePower",
+            "date_published": "2026-11-27",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "The Road to the New Table Experience — What's Coming and What It Means for You",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/the-road-to-the-new-table-experience-what-s-coming-and-what-it-means-for/ba-p/14527749",
+            "author": "AnnaBurkhardt",
+            "date_published": "2026-11-23",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Simplifying Everyday Planning Workflows with Key Data Entry Enhancements in SAP Analytics Cloud QRC4",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/simplifying-everyday-planning-workflows-with-key-data-entry-enhancements-in/ba-p/14523792",
+            "author": "johannes_huhn",
+            "date_published": "2026-11-17",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ],
+        "rest": [
+          {
+            "title": "Smarter Filtering for Story Viewers: Edit Story Filters and New Lite Viewer Filter Support",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/smarter-filtering-for-story-viewers-edit-story-filters-and-new-lite-viewer/ba-p/14523624",
+            "author": "Tunir",
+            "date_published": "2026-11-17",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          },
+          {
+            "title": "Live Versions for SAP Analytics Cloud: Databricks, SharePoint Lists, and SharePoint Excel Are Here!",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/live-versions-for-sap-analytics-cloud-databricks-sharepoint-lists-and/ba-p/14521278",
+            "author": "Max_Gander",
+            "date_published": "2026-11-16",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fri-2026-11-27",
