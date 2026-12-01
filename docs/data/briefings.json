@@ -1,5 +1,124 @@
 [
   {
+    "id": "tue-2026-12-01",
+    "weekday": "Tuesday",
+    "iso": "2026-12-01",
+    "full": "Dec 1, 2026",
+    "title": "5 new SAP blog posts today.",
+    "preview": "5 new SAP blog posts today.",
+    "reads": "21 min",
+    "posts": 5,
+    "tags": [
+      "Business AI",
+      "Analytics Cloud",
+      "Datasphere",
+      "Business Data Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Three New SAP Integration Certifications Go Live: Joule-AGNT, IS-CORE, and IS-AGENTIC",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/three-new-sap-integration-certifications-go-live-joule-agnt-is-core-and-is/ba-p/14532284",
+            "author": "ogettani",
+            "date_published": "2026-11-30",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAP Business AI Platform, ABAP environment – Customer & Partner Roundtable – Update for 2027",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-business-ai-platform-abap-environment-customer-amp-partner-roundtable/ba-p/14531971",
+            "author": "Nora_Klemp",
+            "date_published": "2026-11-30",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "Working with Geographic Coordinate Location Details in Business Data Cloud - SAP Datasphere",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/working-with-geographic-coordinate-location-details-in-business-data-cloud/ba-p/14531744",
+            "author": "I571581",
+            "date_published": "2026-11-30",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "Replacing BW Function Modules in SAP Datasphere with Custom SQL Functions",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/replacing-bw-function-modules-in-sap-datasphere-with-custom-sql-functions/ba-p/14529220",
+            "author": "oktay_doganyildiz",
+            "date_published": "2026-11-30",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "Scripting Data Upload Starter in SAP Analytics Cloud: Three Lifecycle Events and Practical Patterns",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/scripting-data-upload-starter-in-sap-analytics-cloud-three-lifecycle-events/ba-p/14530755",
+            "author": "kaiak",
+            "date_published": "2026-11-30",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "mon-2026-11-30",
     "weekday": "Monday",
     "iso": "2026-11-30",
