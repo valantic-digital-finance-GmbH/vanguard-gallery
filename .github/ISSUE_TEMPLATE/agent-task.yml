@@ -1,0 +1,34 @@
+name: Agent task
+description: A task for the fleet. An agent picks it up once its card is Ready.
+title: "[Task]: "
+labels: ["agent-task"]
+projects: ["mweil-vDF/1"]
+body:
+  - type: markdown
+    attributes:
+      value: Write it so an agent can finish it without asking. Set Machine and Agent on the board card, then move it to Ready.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this is done, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkable points.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Files or areas not to touch, libraries to use or avoid, style rules.
+  - type: input
+    id: test
+    attributes:
+      label: How to test
+      placeholder: "e.g. uv run pytest tests/test_export.py"
