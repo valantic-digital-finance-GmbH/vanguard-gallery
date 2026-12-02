@@ -1,5 +1,161 @@
 [
   {
+    "id": "wed-2026-12-02",
+    "weekday": "Wednesday",
+    "iso": "2026-12-02",
+    "full": "Dec 2, 2026",
+    "title": "8 new SAP blog posts today.",
+    "preview": "8 new SAP blog posts today.",
+    "reads": "36 min",
+    "posts": 8,
+    "tags": [
+      "Business AI",
+      "Analytics Cloud",
+      "SAC Planning",
+      "Business Data Cloud",
+      "Datasphere"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Getting Started with Joule Work Desktop – A User Onboarding Guide",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/getting-started-with-joule-work-desktop-a-user-onboarding-guide/ba-p/14533031",
+            "author": "amrita_varshini",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAP-Managed Provisioning of Joule Work & Joule Studio – End-to-End Setup Guide for all Applications",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-managed-provisioning-of-joule-work-amp-joule-studio-end-to-end-setup/ba-p/14532224",
+            "author": "nageshcaparthy",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Evolving with the SAP Business AI Platform: Our Technology & Integration Operations Certification",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/evolving-with-the-sap-business-ai-platform-our-technology-amp-integration/ba-p/14531755",
+            "author": "Christine13",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "Introducing the SAP Business Data Cloud Operations Certification: The Data Foundation, Certified",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-the-sap-business-data-cloud-operations-certification-the-data/ba-p/14531718",
+            "author": "Christine13",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "SAP Datasphere Is Moving Away from Business Builder. Is That a Good Thing?",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-datasphere-is-moving-away-from-business-builder-is-that-a-good-thing/ba-p/14532873",
+            "author": "suryacreatx",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "Inside SAP Datasphere: The Engine Behind the Interface",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/inside-sap-datasphere-the-engine-behind-the-interface/ba-p/14532600",
+            "author": "suryacreatx",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "Predictive Planning & Smart Predict Blog Posts List",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/predictive-planning-amp-smart-predict-blog-posts-list/ba-p/14532636",
+            "author": "david_serre",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Enabling End-to-End SAP ECC and SAP Analytics Cloud Integration for Planning and Data Write-Back",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/enabling-end-to-end-sap-ecc-and-sap-analytics-cloud-integration-for/ba-p/14502768",
+            "author": "aishunila14",
+            "date_published": "2026-12-01",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "tue-2026-12-01",
     "weekday": "Tuesday",
     "iso": "2026-12-01",
