@@ -1,5 +1,110 @@
 [
   {
+    "id": "thu-2026-12-03",
+    "weekday": "Thursday",
+    "iso": "2026-12-03",
+    "full": "Dec 3, 2026",
+    "title": "5 new SAP blog posts today.",
+    "preview": "5 new SAP blog posts today.",
+    "reads": "21 min",
+    "posts": 5,
+    "tags": [
+      "Business AI",
+      "Business Data Cloud",
+      "Datasphere"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Getting Started with Joule Work Desktop – an Administrator Guide",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/getting-started-with-joule-work-desktop-an-administrator-guide/ba-p/14532601",
+            "author": "nageshcaparthy",
+            "date_published": "2026-12-02",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Getting Joule Work and Joule Studio Live with SAP-Managed Provisioning: A Practical Walkthrough",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/getting-joule-work-and-joule-studio-live-with-sap-managed-provisioning-a/ba-p/14534017",
+            "author": "RanjeetKr",
+            "date_published": "2026-12-02",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "How a BDC Discovery Workshop turns data and AI ambition into a value-led adoption plan",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-a-bdc-discovery-workshop-turns-data-and-ai-ambition-into-a-value-led/ba-p/14531083",
+            "author": "Anelise_Capano",
+            "date_published": "2026-12-02",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAP BW Modernization with SAP Business Data Cloud - Part 1: Optimize",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/sap-bw-modernization-with-sap-business-data-cloud-part-1-optimize/ba-p/14533204",
+            "author": "AxelS",
+            "date_published": "2026-12-02",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "Handling LOB and Long-Text Fields for SAP Datasphere Extraction Using AMDP and CDS Table Functions",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/handling-lob-and-long-text-fields-for-sap-datasphere-extraction-using-amdp/ba-p/14528955",
+            "author": "lakshmisaikumar_kasibatla",
+            "date_published": "2026-12-02",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "wed-2026-12-02",
     "weekday": "Wednesday",
     "iso": "2026-12-02",
