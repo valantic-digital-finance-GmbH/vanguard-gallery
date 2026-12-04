@@ -1,5 +1,78 @@
 [
   {
+    "id": "fri-2026-12-04",
+    "weekday": "Friday",
+    "iso": "2026-12-04",
+    "full": "Dec 4, 2026",
+    "title": "3 new SAP blog posts today.",
+    "preview": "3 new SAP blog posts today.",
+    "reads": "15 min",
+    "posts": 3,
+    "tags": [
+      "Analytics Cloud",
+      "Business AI"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "How are SAP customers building mobile apps today — and where do they want to take it next?",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-are-sap-customers-building-mobile-apps-today-and-where-do-they-want-to/ba-p/14530513",
+            "author": "Jitendra_Kansal",
+            "date_published": "2026-12-03",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAP BTP Hackathon 2026 ファイナリスト座談会 Vol.2",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-btp-hackathon-2026-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88%E5%BA%A7%E8%AB%87%E4%BC%9A-vol-2/ba-p/14535128",
+            "author": "RikuSuetsugu",
+            "date_published": "2026-12-03",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "Maximizing Value with SAP Analytics Cloud: The Power of Continuous Quality Check (CQC) Services",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/maximizing-value-with-sap-analytics-cloud-the-power-of-continuous-quality/ba-p/14535409",
+            "author": "MichaelMoloney",
+            "date_published": "2026-12-03",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "thu-2026-12-03",
     "weekday": "Thursday",
     "iso": "2026-12-03",
