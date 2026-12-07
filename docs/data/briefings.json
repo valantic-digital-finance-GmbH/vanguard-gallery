@@ -6,8 +6,8 @@
     "full": "Dec 7, 2026",
     "title": "4 new SAP blog posts today.",
     "preview": "4 new SAP blog posts today.",
-    "reads": "20 min",
-    "posts": 4,
+    "reads": "25 min",
+    "posts": 5,
     "tags": [
       "Business AI",
       "Analytics Cloud",
@@ -92,7 +92,20 @@
             "board_name": "Technology Blogs by SAP"
           }
         ],
-        "rest": []
+        "rest": [
+          {
+            "title": "Inside SAP Datasphere: Where Does Your Data Actually Go?",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/inside-sap-datasphere-where-does-your-data-actually-go/ba-p/14532662",
+            "author": "suryacreatx",
+            "date_published": "2026-12-07",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ]
       }
     ]
   },
