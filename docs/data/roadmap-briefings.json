@@ -1,5 +1,440 @@
 [
   {
+    "id": "mon-2026-12-07",
+    "iso": "2026-12-07",
+    "full": "7 December 2026",
+    "period": "2026-11-30 – 2026-12-06",
+    "title": "48 changes across 3 products",
+    "preview": "SAP Analytics Cloud: 8 items slipped, 1 item pulled forward, 9 items added. SAP Business Data Cloud: 14 items slipped, 1 item pulled forward, 11 items added. SAP Datasphere: 1 item slipped to Q1 2027,",
+    "total_changes": 48,
+    "products_with_changes": [
+      "SAP Analytics Cloud",
+      "SAP Business Data Cloud",
+      "SAP Datasphere"
+    ],
+    "sections": [
+      {
+        "slug": "sap-analytics-cloud",
+        "name": "SAP Analytics Cloud",
+        "slipped": [
+          {
+            "id": "D31F012D1435429EBE1D3800BD0F772F",
+            "title": "Analytics and Planning Modeling Agent",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=D31F012D1435429EBE1D3800BD0F772F"
+          },
+          {
+            "id": "693A65D5A3634364AA81850A8082219E",
+            "title": "Conversational AI-driven SAC story refinement",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=693A65D5A3634364AA81850A8082219E"
+          },
+          {
+            "id": "99E2AB5BC1554B1288A7629D1EF52B66",
+            "title": "Data Action Design Agent",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=99E2AB5BC1554B1288A7629D1EF52B66"
+          },
+          {
+            "id": "39EAE374AC7B4CDF8A7217FE9B9A6C34",
+            "title": "Data analyzer: changing dimension member order in table and chart",
+            "capability": "Exploratory Data Analysis",
+            "old_quarter": "Q1 2027",
+            "new_quarter": "Q2 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=39EAE374AC7B4CDF8A7217FE9B9A6C34"
+          },
+          {
+            "id": "0EB8974A435A48E39358A064103079F4",
+            "title": "Data analyzer: dynamic filter support for fiscal dimensions using live models in SAP Datasphere",
+            "capability": "Exploratory Data Analysis",
+            "old_quarter": "Q1 2027",
+            "new_quarter": "Q3 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=0EB8974A435A48E39358A064103079F4"
+          },
+          {
+            "id": "9CAA2900FF0145409AF9992CC61CE935",
+            "title": "Data analyzer: support for models with week granularity or user-managed time dimensions",
+            "capability": "Exploratory Data Analysis",
+            "old_quarter": "Q1 2027",
+            "new_quarter": "Q2 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=9CAA2900FF0145409AF9992CC61CE935"
+          },
+          {
+            "id": "1D0C0342C0C94C69B410F82B99E2A059",
+            "title": "Data and Analytics Insights Agent (formerly known as Story Insight Generation)",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=1D0C0342C0C94C69B410F82B99E2A059"
+          },
+          {
+            "id": "C0F14A396CF44853A49B9929B4A787CF",
+            "title": "Enterprise Planning and Simulation Agent",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=C0F14A396CF44853A49B9929B4A787CF"
+          }
+        ],
+        "pulled_forward": [
+          {
+            "id": "F4B920B421EE46B2A719A21247F645EF",
+            "title": "Data lock visualization in the grid in the Microsoft Excel add-in",
+            "capability": "Office Suite Integration",
+            "old_quarter": "Q2 2027",
+            "new_quarter": "Q1 2027",
+            "direction": "backward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=F4B920B421EE46B2A719A21247F645EF"
+          }
+        ],
+        "added": [
+          {
+            "id": "2499DB3CE0F54192BAA41658D8402C5A",
+            "title": "Advanced Formulas: reduce validation runtime",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=2499DB3CE0F54192BAA41658D8402C5A"
+          },
+          {
+            "id": "45E20CB137594CF18D3D2F344C1BD7A1",
+            "title": "BW direct support implementation",
+            "capability": "Office Suite Integration",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=45E20CB137594CF18D3D2F344C1BD7A1"
+          },
+          {
+            "id": "4A9E58366D594F2780A0414D7A375515",
+            "title": "Compass: manage value format and viewer list in simulation result",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=4A9E58366D594F2780A0414D7A375515"
+          },
+          {
+            "id": "CD92EA40CECD42B9B833E69291795511",
+            "title": "Currency table access via currency conversion editor in the Microsoft Excel add-in",
+            "capability": "Office Suite Integration",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=CD92EA40CECD42B9B833E69291795511"
+          },
+          {
+            "id": "A84A4622048D4EA7A68196BD24270834",
+            "title": "Data analyzer: measure-based filters for SAP BW",
+            "capability": "Exploratory Data Analysis",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=A84A4622048D4EA7A68196BD24270834"
+          },
+          {
+            "id": "69B8168644414F07BD30015827FB596C",
+            "title": "Improved member selection with advanced operators and filtering options",
+            "capability": "Office Suite Integration",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=69B8168644414F07BD30015827FB596C"
+          },
+          {
+            "id": "E87F0E1CB84F48A0B41EB45DC1E0C25B",
+            "title": "Job Monitor: expose invalid facts during data action public error",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q4 2026",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=E87F0E1CB84F48A0B41EB45DC1E0C25B"
+          },
+          {
+            "id": "5014B50B8824465AA732B59E965FEAF4",
+            "title": "Parent-child hierarchy exposure for seamless planning in SAP Datasphere",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=5014B50B8824465AA732B59E965FEAF4"
+          },
+          {
+            "id": "FE75491DEC9946648BDF374B91D9B8B4",
+            "title": "Restricted measures with dynamic reference",
+            "capability": "Office Suite Integration",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=FE75491DEC9946648BDF374B91D9B8B4"
+          }
+        ],
+        "deleted": []
+      },
+      {
+        "slug": "sap-business-data-cloud",
+        "name": "SAP Business Data Cloud",
+        "slipped": [
+          {
+            "id": "D31F012D1435429EBE1D3800BD0F772F",
+            "title": "Analytics and Planning Modeling Agent",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=D31F012D1435429EBE1D3800BD0F772F"
+          },
+          {
+            "id": "693A65D5A3634364AA81850A8082219E",
+            "title": "Conversational AI-driven SAC story refinement",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=693A65D5A3634364AA81850A8082219E"
+          },
+          {
+            "id": "99E2AB5BC1554B1288A7629D1EF52B66",
+            "title": "Data Action Design Agent",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=99E2AB5BC1554B1288A7629D1EF52B66"
+          },
+          {
+            "id": "39EAE374AC7B4CDF8A7217FE9B9A6C34",
+            "title": "Data analyzer: changing dimension member order in table and chart",
+            "capability": "Exploratory Data Analysis",
+            "old_quarter": "Q1 2027",
+            "new_quarter": "Q2 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=39EAE374AC7B4CDF8A7217FE9B9A6C34"
+          },
+          {
+            "id": "0EB8974A435A48E39358A064103079F4",
+            "title": "Data analyzer: dynamic filter support for fiscal dimensions using live models in SAP Datasphere",
+            "capability": "Exploratory Data Analysis",
+            "old_quarter": "Q1 2027",
+            "new_quarter": "Q3 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=0EB8974A435A48E39358A064103079F4"
+          },
+          {
+            "id": "9CAA2900FF0145409AF9992CC61CE935",
+            "title": "Data analyzer: support for models with week granularity or user-managed time dimensions",
+            "capability": "Exploratory Data Analysis",
+            "old_quarter": "Q1 2027",
+            "new_quarter": "Q2 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=9CAA2900FF0145409AF9992CC61CE935"
+          },
+          {
+            "id": "1D0C0342C0C94C69B410F82B99E2A059",
+            "title": "Data and Analytics Insights Agent (formerly known as Story Insight Generation)",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=1D0C0342C0C94C69B410F82B99E2A059"
+          },
+          {
+            "id": "2BCC8D150BBC4AB3AE3E16E8C1200A8A",
+            "title": "Data products for energy settlement master data",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=2BCC8D150BBC4AB3AE3E16E8C1200A8A"
+          },
+          {
+            "id": "48CBEB6B7E124F6B9308699DD368B06B",
+            "title": "Data products for utilities billing document",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=48CBEB6B7E124F6B9308699DD368B06B"
+          },
+          {
+            "id": "BB57E4273F50495597159A5B6CC29D7C",
+            "title": "Data products for utilities invoicing document",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=BB57E4273F50495597159A5B6CC29D7C"
+          },
+          {
+            "id": "000D3ABE772D1FD0908F2720D5DD7797",
+            "title": "Data products for utilities master data objects",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=000D3ABE772D1FD0908F2720D5DD7797"
+          },
+          {
+            "id": "3D0A9618B5724295B290A040FE0C0118",
+            "title": "Data products for utilities meter reading document",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=3D0A9618B5724295B290A040FE0C0118"
+          },
+          {
+            "id": "C0F14A396CF44853A49B9929B4A787CF",
+            "title": "Enterprise Planning and Simulation Agent",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=C0F14A396CF44853A49B9929B4A787CF"
+          },
+          {
+            "id": "094A9007A0AA46F9BF76458294983A21",
+            "title": "Support SharePoint connection as source for replication flows during initial load",
+            "capability": "Data Connectivity Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=094A9007A0AA46F9BF76458294983A21"
+          }
+        ],
+        "pulled_forward": [
+          {
+            "id": "F4B920B421EE46B2A719A21247F645EF",
+            "title": "Data lock visualization in the grid in the Microsoft Excel add-in",
+            "capability": "Office Suite Integration",
+            "old_quarter": "Q2 2027",
+            "new_quarter": "Q1 2027",
+            "direction": "backward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=F4B920B421EE46B2A719A21247F645EF"
+          }
+        ],
+        "added": [
+          {
+            "id": "2499DB3CE0F54192BAA41658D8402C5A",
+            "title": "Advanced Formulas: reduce validation runtime",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=2499DB3CE0F54192BAA41658D8402C5A"
+          },
+          {
+            "id": "45E20CB137594CF18D3D2F344C1BD7A1",
+            "title": "BW direct support implementation",
+            "capability": "Office Suite Integration",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=45E20CB137594CF18D3D2F344C1BD7A1"
+          },
+          {
+            "id": "4A9E58366D594F2780A0414D7A375515",
+            "title": "Compass: manage value format and viewer list in simulation result",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=4A9E58366D594F2780A0414D7A375515"
+          },
+          {
+            "id": "CD92EA40CECD42B9B833E69291795511",
+            "title": "Currency table access via currency conversion editor in the Microsoft Excel add-in",
+            "capability": "Office Suite Integration",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=CD92EA40CECD42B9B833E69291795511"
+          },
+          {
+            "id": "A84A4622048D4EA7A68196BD24270834",
+            "title": "Data analyzer: measure-based filters for SAP BW",
+            "capability": "Exploratory Data Analysis",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=A84A4622048D4EA7A68196BD24270834"
+          },
+          {
+            "id": "7E7CC7CF9B46439D9B56F781FD32DAE3",
+            "title": "Enable filter variables based on hierarchy node",
+            "capability": "Data Modeling",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=7E7CC7CF9B46439D9B56F781FD32DAE3"
+          },
+          {
+            "id": "69B8168644414F07BD30015827FB596C",
+            "title": "Improved member selection with advanced operators and filtering options",
+            "capability": "Office Suite Integration",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=69B8168644414F07BD30015827FB596C"
+          },
+          {
+            "id": "E87F0E1CB84F48A0B41EB45DC1E0C25B",
+            "title": "Job Monitor: expose invalid facts during data action public error",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q4 2026",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=E87F0E1CB84F48A0B41EB45DC1E0C25B"
+          },
+          {
+            "id": "5014B50B8824465AA732B59E965FEAF4",
+            "title": "Parent-child hierarchy exposure for seamless planning in SAP Datasphere",
+            "capability": "Business Planning and Forecasting",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=5014B50B8824465AA732B59E965FEAF4"
+          },
+          {
+            "id": "FE75491DEC9946648BDF374B91D9B8B4",
+            "title": "Restricted measures with dynamic reference",
+            "capability": "Office Suite Integration",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=FE75491DEC9946648BDF374B91D9B8B4"
+          },
+          {
+            "id": "B3640ACB11964D95B1FA4AAE00086FE8",
+            "title": "Simplified generation of SQL analyzer plan files",
+            "capability": "Data Modeling",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=B3640ACB11964D95B1FA4AAE00086FE8"
+          }
+        ],
+        "deleted": []
+      },
+      {
+        "slug": "sap-datasphere",
+        "name": "SAP Datasphere",
+        "slipped": [
+          {
+            "id": "094A9007A0AA46F9BF76458294983A21",
+            "title": "Support SharePoint connection as source for replication flows during initial load",
+            "capability": "Data Connectivity Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=094A9007A0AA46F9BF76458294983A21"
+          }
+        ],
+        "pulled_forward": [],
+        "added": [
+          {
+            "id": "7E7CC7CF9B46439D9B56F781FD32DAE3",
+            "title": "Enable filter variables based on hierarchy node",
+            "capability": "Data Modeling",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=7E7CC7CF9B46439D9B56F781FD32DAE3"
+          },
+          {
+            "id": "B3640ACB11964D95B1FA4AAE00086FE8",
+            "title": "Simplified generation of SQL analyzer plan files",
+            "capability": "Data Modeling",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=B3640ACB11964D95B1FA4AAE00086FE8"
+          }
+        ],
+        "deleted": [
+          {
+            "id": "D31F012D1435429EBE1D3800BD0F772F",
+            "title": "Analytics and Planning Modeling Agent",
+            "capability": "Data Modeling",
+            "quarter": "Q4 2026",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=D31F012D1435429EBE1D3800BD0F772F"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "mon-2026-11-30",
     "iso": "2026-11-30",
     "full": "30 November 2026",
@@ -1400,233 +1835,6 @@
         "name": "SAP Datasphere",
         "slipped": [],
         "added": [],
-        "deleted": []
-      }
-    ]
-  },
-  {
-    "id": "mon-2026-09-07",
-    "iso": "2026-09-07",
-    "full": "7 September 2026",
-    "period": "2026-08-31 – 2026-09-06",
-    "title": "24 changes across 3 products",
-    "preview": "SAP Analytics Cloud: 1 item slipped to Q4 2026, 6 items added, 1 item deleted. SAP Business Data Cloud: 5 items slipped, 7 items added, 1 item deleted. SAP Datasphere: 1 item slipped to Q1 2027, 2 ite",
-    "total_changes": 24,
-    "products_with_changes": [
-      "SAP Analytics Cloud",
-      "SAP Business Data Cloud",
-      "SAP Datasphere"
-    ],
-    "sections": [
-      {
-        "slug": "sap-analytics-cloud",
-        "name": "SAP Analytics Cloud",
-        "slipped": [
-          {
-            "id": "36D62E9CD1664923AA37BB0B19DC8329",
-            "title": "Custom axis title",
-            "old_quarter": "Q1 2027",
-            "new_quarter": "Q4 2026",
-            "direction": "backward",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=36D62E9CD1664923AA37BB0B19DC8329"
-          }
-        ],
-        "added": [
-          {
-            "id": "7F542B5CACB64E0BABA9B79EC9CE0C0E",
-            "title": "Data panel enhancements in the quick builder panel for tables and charts",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=7F542B5CACB64E0BABA9B79EC9CE0C0E"
-          },
-          {
-            "id": "5C2DBB3EAF0F4F5CBA94FE6CA9CC2A7D",
-            "title": "Disable time member disambiguation",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=5C2DBB3EAF0F4F5CBA94FE6CA9CC2A7D"
-          },
-          {
-            "id": "805943BD93294E4BA41253093C2E2AE6",
-            "title": "Drag and drop reordering of measures in the builder and quick builder (BW live)",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=805943BD93294E4BA41253093C2E2AE6"
-          },
-          {
-            "id": "DAEE0CCA509F46D492F57971B5C4E18D",
-            "title": "Merge cells with repeated names in table dimensions",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=DAEE0CCA509F46D492F57971B5C4E18D"
-          },
-          {
-            "id": "D31F012D1435429EBE1D3800BD0F772F",
-            "title": "Analytics and Planning Modeling Agent",
-            "quarter": "Q4 2026",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=D31F012D1435429EBE1D3800BD0F772F"
-          },
-          {
-            "id": "CD403296BFF347438D092C23F35988CE",
-            "title": "Comment management enables users to selectively copy comments and copy across dimension members",
-            "quarter": "Q4 2026",
-            "capability": "Insight Sharing and Collaboration",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=CD403296BFF347438D092C23F35988CE"
-          }
-        ],
-        "deleted": [
-          {
-            "id": "000D3AAC9DD21FD0A7DDD15678801988",
-            "title": "Multi Actions: API step to support business user authentication",
-            "quarter": "Product Vision",
-            "capability": "Business Planning and Forecasting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=000D3AAC9DD21FD0A7DDD15678801988"
-          }
-        ]
-      },
-      {
-        "slug": "sap-business-data-cloud",
-        "name": "SAP Business Data Cloud",
-        "slipped": [
-          {
-            "id": "571FEA0A0D121EDFA3F4DD6438447DB6",
-            "title": "Restricted measure based on node-level hierarchy",
-            "old_quarter": "Q4 2026",
-            "new_quarter": "Q1 2027",
-            "direction": "forward",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=571FEA0A0D121EDFA3F4DD6438447DB6"
-          },
-          {
-            "id": "C22C3A1E3F7C49859BF79D46254D7ECA",
-            "title": "Analytical insights capability in Joule and just ask feature: intent framework",
-            "old_quarter": "Q4 2026",
-            "new_quarter": "Q1 2027",
-            "direction": "forward",
-            "capability": "AI for Planning and Analytics",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=C22C3A1E3F7C49859BF79D46254D7ECA"
-          },
-          {
-            "id": "000D3AAC9DD21FD0A4C203167B3998EE",
-            "title": "Creation and push of data products through the data product generator",
-            "old_quarter": "Q3 2026",
-            "new_quarter": "Q4 2026",
-            "direction": "forward",
-            "capability": "Business Warehouse Modernization",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=000D3AAC9DD21FD0A4C203167B3998EE"
-          },
-          {
-            "id": "74282CE17CEA4928AB9390A77D103649",
-            "title": "Revenue intelligence application",
-            "old_quarter": "Q3 2026",
-            "new_quarter": "Q1 2027",
-            "direction": "forward",
-            "capability": "Financial Analytics",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=74282CE17CEA4928AB9390A77D103649"
-          },
-          {
-            "id": "36D62E9CD1664923AA37BB0B19DC8329",
-            "title": "Custom axis title",
-            "old_quarter": "Q1 2027",
-            "new_quarter": "Q4 2026",
-            "direction": "backward",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=36D62E9CD1664923AA37BB0B19DC8329"
-          }
-        ],
-        "added": [
-          {
-            "id": "D500BDC016494CDBAF4AC408B60280C4",
-            "title": "Spark-based replication flows for SAP Datasphere embedded object store",
-            "quarter": "Q2 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=D500BDC016494CDBAF4AC408B60280C4"
-          },
-          {
-            "id": "7F542B5CACB64E0BABA9B79EC9CE0C0E",
-            "title": "Data panel enhancements in the quick builder panel for tables and charts",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=7F542B5CACB64E0BABA9B79EC9CE0C0E"
-          },
-          {
-            "id": "5C2DBB3EAF0F4F5CBA94FE6CA9CC2A7D",
-            "title": "Disable time member disambiguation",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=5C2DBB3EAF0F4F5CBA94FE6CA9CC2A7D"
-          },
-          {
-            "id": "805943BD93294E4BA41253093C2E2AE6",
-            "title": "Drag and drop reordering of measures in the builder and quick builder (BW live)",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=805943BD93294E4BA41253093C2E2AE6"
-          },
-          {
-            "id": "DAEE0CCA509F46D492F57971B5C4E18D",
-            "title": "Merge cells with repeated names in table dimensions",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=DAEE0CCA509F46D492F57971B5C4E18D"
-          },
-          {
-            "id": "D31F012D1435429EBE1D3800BD0F772F",
-            "title": "Analytics and Planning Modeling Agent",
-            "quarter": "Q4 2026",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=D31F012D1435429EBE1D3800BD0F772F"
-          },
-          {
-            "id": "CD403296BFF347438D092C23F35988CE",
-            "title": "Comment management enables users to selectively copy comments and copy across dimension members",
-            "quarter": "Q4 2026",
-            "capability": "Other",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=CD403296BFF347438D092C23F35988CE"
-          }
-        ],
-        "deleted": [
-          {
-            "id": "000D3AAC9DD21FD0A7DDD15678801988",
-            "title": "Multi Actions: API step to support business user authentication",
-            "quarter": "Product Vision",
-            "capability": "Business Planning and Forecasting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=000D3AAC9DD21FD0A7DDD15678801988"
-          }
-        ]
-      },
-      {
-        "slug": "sap-datasphere",
-        "name": "SAP Datasphere",
-        "slipped": [
-          {
-            "id": "571FEA0A0D121EDFA3F4DD6438447DB6",
-            "title": "Restricted measure based on node-level hierarchy",
-            "old_quarter": "Q4 2026",
-            "new_quarter": "Q1 2027",
-            "direction": "forward",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=571FEA0A0D121EDFA3F4DD6438447DB6"
-          }
-        ],
-        "added": [
-          {
-            "id": "D500BDC016494CDBAF4AC408B60280C4",
-            "title": "Spark-based replication flows for SAP Datasphere embedded object store",
-            "quarter": "Q2 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=D500BDC016494CDBAF4AC408B60280C4"
-          },
-          {
-            "id": "D31F012D1435429EBE1D3800BD0F772F",
-            "title": "Analytics and Planning Modeling Agent",
-            "quarter": "Q4 2026",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=D31F012D1435429EBE1D3800BD0F772F"
-          }
-        ],
         "deleted": []
       }
     ]
