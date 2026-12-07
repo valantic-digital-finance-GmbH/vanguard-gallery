@@ -1,5 +1,102 @@
 [
   {
+    "id": "mon-2026-12-07",
+    "weekday": "Monday",
+    "iso": "2026-12-07",
+    "full": "Dec 7, 2026",
+    "title": "4 new SAP blog posts today.",
+    "preview": "4 new SAP blog posts today.",
+    "reads": "20 min",
+    "posts": 4,
+    "tags": [
+      "Business AI",
+      "Analytics Cloud",
+      "Datasphere",
+      "Business Data Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "SAP Joule - Understanding the Basics",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-joule-understanding-the-basics/ba-p/14536458",
+            "author": "Myvizhipriya_Thangaraj_2810",
+            "date_published": "2026-12-05",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "Learn how to reduce AI Use Case Development cost using Joule Studio through our live webinar",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/learn-how-to-reduce-ai-use-case-development-cost-using-joule-studio-through/ba-p/14536272",
+            "author": "RobertKelly",
+            "date_published": "2026-12-04",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "Unlocking Hidden Intelligence in SAP Long Texts: Replicating STXH/STXL into SAP Business Data Cloud",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/unlocking-hidden-intelligence-in-sap-long-texts-replicating-stxh-stxl-into/ba-p/14535588",
+            "author": "jeet_kapase",
+            "date_published": "2026-12-04",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "はじめてのSAP Datasphere  ｰ  モデリングと可視化",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEsap-datasphere-%EF%BD%B0-%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%A8%E5%8F%AF%E8%A6%96%E5%8C%96/ba-p/14535714",
+            "author": "yuiyoshikawa",
+            "date_published": "2026-12-04",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "fri-2026-12-04",
     "weekday": "Friday",
     "iso": "2026-12-04",
