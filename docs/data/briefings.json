@@ -1,5 +1,76 @@
 [
   {
+    "id": "tue-2026-12-08",
+    "weekday": "Tuesday",
+    "iso": "2026-12-08",
+    "full": "Dec 8, 2026",
+    "title": "3 new SAP blog posts today.",
+    "preview": "3 new SAP blog posts today.",
+    "reads": "11 min",
+    "posts": 3,
+    "tags": [
+      "Business AI",
+      "Datasphere"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Understanding Agent Harness: Powering Enterprise AI Agents with SAP Business AI",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/understanding-agent-harness-powering-enterprise-ai-agents-with-sap-business/ba-p/14537237",
+            "author": "RanjeetKr",
+            "date_published": "2026-12-07",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "Green on the Dashboard, Ready in Reality? 12 Signals of SAP S/4HANA Readiness",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/green-on-the-dashboard-ready-in-reality-12-signals-of-sap-s-4hana-readiness/ba-p/14534565",
+            "author": "vikramramdev",
+            "date_published": "2026-12-07",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "Using Database Explorer to View, Analyze and Download Data from SAP Datasphere Objects",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/using-database-explorer-to-view-analyze-and-download-data-from-sap/ba-p/13757347",
+            "author": "NilimaRodrigues06",
+            "date_published": "2026-12-07",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "mon-2026-12-07",
     "weekday": "Monday",
     "iso": "2026-12-07",
