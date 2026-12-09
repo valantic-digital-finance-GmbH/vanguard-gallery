@@ -1,5 +1,42 @@
 [
   {
+    "id": "wed-2026-12-09",
+    "weekday": "Wednesday",
+    "iso": "2026-12-09",
+    "full": "Dec 9, 2026",
+    "title": "1 new SAP blog posts today.",
+    "preview": "1 new SAP blog posts today.",
+    "reads": "5 min",
+    "posts": 1,
+    "tags": [
+      "Business AI"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "From Guesswork to Readiness – The Readiness Inspection and Guidance Tool for Joule Scenarios",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/from-guesswork-to-readiness-the-readiness-inspection-and-guidance-tool-for/ba-p/14532891",
+            "author": "Setu_Saxena1",
+            "date_published": "2026-12-08",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "tue-2026-12-08",
     "weekday": "Tuesday",
     "iso": "2026-12-08",
