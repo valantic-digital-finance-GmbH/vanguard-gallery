@@ -1,5 +1,113 @@
 [
   {
+    "id": "thu-2026-12-10",
+    "weekday": "Thursday",
+    "iso": "2026-12-10",
+    "full": "Dec 10, 2026",
+    "title": "5 new SAP blog posts today.",
+    "preview": "5 new SAP blog posts today.",
+    "reads": "25 min",
+    "posts": 5,
+    "tags": [
+      "Datasphere",
+      "Business Data Cloud",
+      "Analytics Cloud",
+      "Business AI"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Getting Started with SAP Joule: Skills, AI Agents & What's Next in Joule Studio",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/getting-started-with-sap-joule-skills-ai-agents-amp-what-s-next-in-joule/ba-p/14533709",
+            "author": "sridivyasindhuja_pasupul43b61f",
+            "date_published": "2026-12-09",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "SAP Databricks Data Sharing with SAP Business Data Cloud Governance",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-databricks-data-sharing-with-sap-business-data-cloud-governance/ba-p/14495731",
+            "author": "eduardo_nedel",
+            "date_published": "2026-12-09",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAP Analytics Explained: A Simple Guide to SAC, Datasphere and Business Data Cloud",
+            "url": "https://community.sap.com/t5/data-and-analytics-blog-posts/sap-analytics-explained-a-simple-guide-to-sac-datasphere-and-business-data/ba-p/14536648",
+            "author": "AkshayNalange",
+            "date_published": "2026-12-09",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-analyticsblog-board",
+            "board_name": "Data and Analytics Blog Posts"
+          },
+          {
+            "title": "Modernizing SAP BW: Technical Architecture and Migration to SAP Business Data Cloud",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/modernizing-sap-bw-technical-architecture-and-migration-to-sap-business/ba-p/14536973",
+            "author": "AndreasDietz",
+            "date_published": "2026-12-09",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "SAP S/4HANA Live Data Federation with SAP Datasphere: From DP Agent to ABAP Cloud and Clean Core",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-s-4hana-live-data-federation-with-sap-datasphere-from-dp-agent-to-abap/ba-p/14538812",
+            "author": "raphael_walter",
+            "date_published": "2026-12-09",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "wed-2026-12-09",
     "weekday": "Wednesday",
     "iso": "2026-12-09",
