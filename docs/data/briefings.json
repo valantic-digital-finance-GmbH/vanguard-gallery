@@ -1,5 +1,66 @@
 [
   {
+    "id": "fri-2026-12-11",
+    "weekday": "Friday",
+    "iso": "2026-12-11",
+    "full": "Dec 11, 2026",
+    "title": "2 new SAP blog posts today.",
+    "preview": "2 new SAP blog posts today.",
+    "reads": "10 min",
+    "posts": 2,
+    "tags": [
+      "Analytics Cloud",
+      "Datasphere"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "SAP Datasphere: Transforming Parent-Child Hierarchies into Flat Structures",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-datasphere-transforming-parent-child-hierarchies-into-flat-structures/ba-p/14537224",
+            "author": "saikat_pal5",
+            "date_published": "2026-12-10",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "Building Dynamic Variance Analysis Using SAP Analytics Cloud Scripting",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/building-dynamic-variance-analysis-using-sap-analytics-cloud-scripting/ba-p/14539358",
+            "author": "suryacreatx",
+            "date_published": "2026-12-10",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "thu-2026-12-10",
     "weekday": "Thursday",
     "iso": "2026-12-10",
