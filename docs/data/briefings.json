@@ -1,5 +1,115 @@
 [
   {
+    "id": "mon-2026-12-14",
+    "weekday": "Monday",
+    "iso": "2026-12-14",
+    "full": "Dec 14, 2026",
+    "title": "6 new SAP blog posts today.",
+    "preview": "6 new SAP blog posts today.",
+    "reads": "26 min",
+    "posts": 6,
+    "tags": [
+      "Business AI",
+      "Datasphere",
+      "Business Data Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Everything about SAP Business AI FinOps",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/everything-about-sap-business-ai-finops/ba-p/14540526",
+            "author": "rajarajeswari_kaliyaperum",
+            "date_published": "2026-12-13",
+            "matching_tags": [
+              "SAP Business AI",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "SAP Business AI FinOps -Part 2: Designing the FinOps Dashboard",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-business-ai-finops-part-2-designing-the-finops-dashboard/ba-p/14522125",
+            "author": "rajarajeswari_kaliyaperum",
+            "date_published": "2026-12-13",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "Joule Studio Is Reaching Your Hands — Here Is What Partners Need to Know",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/joule-studio-is-reaching-your-hands-here-is-what-partners-need-to-know/ba-p/14540392",
+            "author": "StephanKoenig",
+            "date_published": "2026-12-11",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": [
+          {
+            "title": "Admin Guide for SAP Document AI (Document Grounding) – SAP-managed provisioning for Joule",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/admin-guide-for-sap-document-ai-document-grounding-sap-managed-provisioning/ba-p/14539705",
+            "author": "nageshcaparthy",
+            "date_published": "2026-12-11",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "My First Joule Agent: What Happened When I Tested AI's Work Like a Consultant",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/my-first-joule-agent-what-happened-when-i-tested-ai-s-work-like-a/ba-p/14534412",
+            "author": "VijjeyRao",
+            "date_published": "2026-12-11",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ]
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "AI-Driven Datasphere Modeling: Why You Need a Three-Layer Validation Pipeline to Improve Deployment",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/ai-driven-datasphere-modeling-why-you-need-a-three-layer-validation/ba-p/14540320",
+            "author": "Yonggang_Yu",
+            "date_published": "2026-12-11",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "fri-2026-12-11",
     "weekday": "Friday",
     "iso": "2026-12-11",
