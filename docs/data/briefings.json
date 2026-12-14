@@ -6,8 +6,8 @@
     "full": "Dec 14, 2026",
     "title": "6 new SAP blog posts today.",
     "preview": "6 new SAP blog posts today.",
-    "reads": "26 min",
-    "posts": 6,
+    "reads": "31 min",
+    "posts": 7,
     "tags": [
       "Business AI",
       "Datasphere",
@@ -105,7 +105,20 @@
             "board_name": "Technology Blogs by SAP"
           }
         ],
-        "rest": []
+        "rest": [
+          {
+            "title": "Inside SAP Datasphere: What Happens When You Query a View?",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/inside-sap-datasphere-what-happens-when-you-query-a-view/ba-p/14535145",
+            "author": "suryacreatx",
+            "date_published": "2026-12-14",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ]
       }
     ]
   },
