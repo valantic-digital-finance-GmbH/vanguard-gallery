@@ -1,5 +1,148 @@
 [
   {
+    "id": "mon-2026-12-14",
+    "iso": "2026-12-14",
+    "full": "14 December 2026",
+    "period": "2026-12-07 – 2026-12-13",
+    "title": "13 changes across 3 products",
+    "preview": "SAP Analytics Cloud: 1 item slipped to Q1 2027, 1 item added. SAP Business Data Cloud: 2 items slipped, 4 items added, 4 items deleted. SAP Datasphere: 1 item added",
+    "total_changes": 13,
+    "products_with_changes": [
+      "SAP Analytics Cloud",
+      "SAP Business Data Cloud",
+      "SAP Datasphere"
+    ],
+    "sections": [
+      {
+        "slug": "sap-analytics-cloud",
+        "name": "SAP Analytics Cloud",
+        "slipped": [
+          {
+            "id": "965E34650AEC485084D7DEF14EBC0225",
+            "title": "Joule support for performance analysis and quick fixes for story design",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=965E34650AEC485084D7DEF14EBC0225"
+          }
+        ],
+        "pulled_forward": [],
+        "added": [
+          {
+            "id": "E95CE34C02904574AAB1F31E0C14D80C",
+            "title": "Support choosing the displayed table title using name or description",
+            "capability": "Office Suite Integration",
+            "quarter": "",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=E95CE34C02904574AAB1F31E0C14D80C"
+          }
+        ],
+        "deleted": []
+      },
+      {
+        "slug": "sap-business-data-cloud",
+        "name": "SAP Business Data Cloud",
+        "slipped": [
+          {
+            "id": "965E34650AEC485084D7DEF14EBC0225",
+            "title": "Joule support for performance analysis and quick fixes for story design",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=965E34650AEC485084D7DEF14EBC0225"
+          },
+          {
+            "id": "A6C4B0FB18D74A9FB52C9F8EBCBF3572",
+            "title": "Omnichannel Promotion Pricing for Promotion Data Product in SAP BDC",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=A6C4B0FB18D74A9FB52C9F8EBCBF3572"
+          }
+        ],
+        "pulled_forward": [],
+        "added": [
+          {
+            "id": "3C016F54CEC842308BE244341E2B6E31",
+            "title": "Liquid clustering for local table in file spaces",
+            "capability": "Data Modeling",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=3C016F54CEC842308BE244341E2B6E31"
+          },
+          {
+            "id": "C28E4FDC29614C52B1F51CCD7F597417",
+            "title": "SAP Business Warehouse application migration accelerator for SAP BW 7.5",
+            "capability": "Business Warehouse Modernization",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=C28E4FDC29614C52B1F51CCD7F597417"
+          },
+          {
+            "id": "ECCEA3CF402C4B0A8E0E5346B9F22374",
+            "title": "SAP Business Warehouse application migration accelerator for SAP BW/4HANA",
+            "capability": "Business Warehouse Modernization",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=ECCEA3CF402C4B0A8E0E5346B9F22374"
+          },
+          {
+            "id": "E95CE34C02904574AAB1F31E0C14D80C",
+            "title": "Support choosing the displayed table title using name or description",
+            "capability": "Office Suite Integration",
+            "quarter": "",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=E95CE34C02904574AAB1F31E0C14D80C"
+          }
+        ],
+        "deleted": [
+          {
+            "id": "C6341607E4EF4F92B8A4473C217E9EC7",
+            "title": "Cloud ERP intelligence: enhancement for data product project network",
+            "capability": "Data Product Management",
+            "quarter": "Q4 2026",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=C6341607E4EF4F92B8A4473C217E9EC7"
+          },
+          {
+            "id": "3C46D8ABD6E74054A97518F8A9E3B3F4",
+            "title": "Cloud ERP intelligence: enhancement of Data Product Project",
+            "capability": "Data Product Management",
+            "quarter": "",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=3C46D8ABD6E74054A97518F8A9E3B3F4"
+          },
+          {
+            "id": "C0090B2067644090ADC3DEBC00C2632A",
+            "title": "Cloud ERP intelligence: project claim",
+            "capability": "Data Product Management",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=C0090B2067644090ADC3DEBC00C2632A"
+          },
+          {
+            "id": "000D3ABE772D1FD0A5A17B3D6CCDFBFA",
+            "title": "Cloud ERP intelligence: project portfolio",
+            "capability": "Data Product Management",
+            "quarter": "Q4 2026",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=000D3ABE772D1FD0A5A17B3D6CCDFBFA"
+          }
+        ]
+      },
+      {
+        "slug": "sap-datasphere",
+        "name": "SAP Datasphere",
+        "slipped": [],
+        "pulled_forward": [],
+        "added": [
+          {
+            "id": "3C016F54CEC842308BE244341E2B6E31",
+            "title": "Liquid clustering for local table in file spaces",
+            "capability": "Data Modeling",
+            "quarter": "Q2 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=3C016F54CEC842308BE244341E2B6E31"
+          }
+        ],
+        "deleted": []
+      }
+    ]
+  },
+  {
     "id": "mon-2026-12-07",
     "iso": "2026-12-07",
     "full": "7 December 2026",
@@ -1698,143 +1841,6 @@
             "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=69B1C698813F4D80A598094C0CA6EC22"
           }
         ],
-        "deleted": []
-      }
-    ]
-  },
-  {
-    "id": "mon-2026-09-14",
-    "iso": "2026-09-14",
-    "full": "14 September 2026",
-    "period": "2026-09-07 – 2026-09-13",
-    "title": "13 changes across 2 products",
-    "preview": "SAP Analytics Cloud: 1 item slipped to Q4 2026, 5 items added, 1 item deleted. SAP Business Data Cloud: 1 item slipped to Q4 2026, 4 items added, 1 item deleted",
-    "total_changes": 13,
-    "products_with_changes": [
-      "SAP Analytics Cloud",
-      "SAP Business Data Cloud"
-    ],
-    "sections": [
-      {
-        "slug": "sap-analytics-cloud",
-        "name": "SAP Analytics Cloud",
-        "slipped": [
-          {
-            "id": "0ECED13CD9E14BC48F4F6457C4C35F29",
-            "title": "Result limit settings for tables",
-            "old_quarter": "Q1 2027",
-            "new_quarter": "Q4 2026",
-            "direction": "backward",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=0ECED13CD9E14BC48F4F6457C4C35F29"
-          }
-        ],
-        "added": [
-          {
-            "id": "7EF3654A22A94CEE8A059D6601FCF249",
-            "title": "Analytics Narrative Agent",
-            "quarter": "Q4 2026",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=7EF3654A22A94CEE8A059D6601FCF249"
-          },
-          {
-            "id": "EE39631A2225413B8B1A114BFA506B9E",
-            "title": "Smart insights support for non-additive and semi-additive measures",
-            "quarter": "Q1 2027",
-            "capability": "AI for Planning and Analytics",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=EE39631A2225413B8B1A114BFA506B9E"
-          },
-          {
-            "id": "6D7E0300BC1A44D6A8CE5D7279756B69",
-            "title": "Multi Actions: auto termination of stalled executions",
-            "quarter": "Q1 2027",
-            "capability": "Business Planning and Forecasting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=6D7E0300BC1A44D6A8CE5D7279756B69"
-          },
-          {
-            "id": "2432495947CA4DD980B1E99429D8502F",
-            "title": "Multi Actions: customize of success criteria for API steps",
-            "quarter": "Q1 2027",
-            "capability": "Business Planning and Forecasting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=2432495947CA4DD980B1E99429D8502F"
-          },
-          {
-            "id": "06CEE48165DC4B8384C5C0F87616888F",
-            "title": "Plan Entry: story API for reading and writing data to the model object",
-            "quarter": "Q1 2027",
-            "capability": "AI for Planning and Analytics",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=06CEE48165DC4B8384C5C0F87616888F"
-          }
-        ],
-        "deleted": [
-          {
-            "id": "805943BD93294E4BA41253093C2E2AE6",
-            "title": "Drag and drop reordering of measures in the builder and quick builder (BW live)",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=805943BD93294E4BA41253093C2E2AE6"
-          }
-        ]
-      },
-      {
-        "slug": "sap-business-data-cloud",
-        "name": "SAP Business Data Cloud",
-        "slipped": [
-          {
-            "id": "0ECED13CD9E14BC48F4F6457C4C35F29",
-            "title": "Result limit settings for tables",
-            "old_quarter": "Q1 2027",
-            "new_quarter": "Q4 2026",
-            "direction": "backward",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=0ECED13CD9E14BC48F4F6457C4C35F29"
-          }
-        ],
-        "added": [
-          {
-            "id": "EE39631A2225413B8B1A114BFA506B9E",
-            "title": "Smart insights support for non-additive and semi-additive measures",
-            "quarter": "Q1 2027",
-            "capability": "AI for Planning and Analytics",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=EE39631A2225413B8B1A114BFA506B9E"
-          },
-          {
-            "id": "6D7E0300BC1A44D6A8CE5D7279756B69",
-            "title": "Multi Actions: auto termination of stalled executions",
-            "quarter": "Q1 2027",
-            "capability": "Business Planning and Forecasting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=6D7E0300BC1A44D6A8CE5D7279756B69"
-          },
-          {
-            "id": "2432495947CA4DD980B1E99429D8502F",
-            "title": "Multi Actions: customize of success criteria for API steps",
-            "quarter": "Q1 2027",
-            "capability": "Business Planning and Forecasting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=2432495947CA4DD980B1E99429D8502F"
-          },
-          {
-            "id": "06CEE48165DC4B8384C5C0F87616888F",
-            "title": "Plan Entry: story API for reading and writing data to the model object",
-            "quarter": "Q1 2027",
-            "capability": "AI for Planning and Analytics",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=06CEE48165DC4B8384C5C0F87616888F"
-          }
-        ],
-        "deleted": [
-          {
-            "id": "805943BD93294E4BA41253093C2E2AE6",
-            "title": "Drag and drop reordering of measures in the builder and quick builder (BW live)",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=805943BD93294E4BA41253093C2E2AE6"
-          }
-        ]
-      },
-      {
-        "slug": "sap-datasphere",
-        "name": "SAP Datasphere",
-        "slipped": [],
-        "added": [],
         "deleted": []
       }
     ]
