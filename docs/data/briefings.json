@@ -1,5 +1,115 @@
 [
   {
+    "id": "wed-2026-12-16",
+    "weekday": "Wednesday",
+    "iso": "2026-12-16",
+    "full": "Dec 16, 2026",
+    "title": "6 new SAP blog posts today.",
+    "preview": "6 new SAP blog posts today.",
+    "reads": "18 min",
+    "posts": 6,
+    "tags": [
+      "Business AI",
+      "Business Data Cloud",
+      "Datasphere"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "SAP Joule Studio – End-to-End AI Agent Development Guide",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-studio-end-to-end-ai-agent-development-guide/ba-p/14542225",
+            "author": "MohamedThamimulAnsari",
+            "date_published": "2026-12-15",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Agent-led process intelligence: How AI agents are changing process analysis",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/agent-led-process-intelligence-how-ai-agents-are-changing-process-analysis/ba-p/14541988",
+            "author": "Sofia_Ceccatelli",
+            "date_published": "2026-12-15",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Building Your First Joule Work Skill: A Practical Walkthrough",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/building-your-first-joule-work-skill-a-practical-walkthrough/ba-p/14541978",
+            "author": "DINESHKUMAR_",
+            "date_published": "2026-12-15",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": [
+          {
+            "title": "Joule Skill_SAP Error Resolution Advisor: AI-Powered Troubleshooting — Right Inside Joule Work",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/joule-skill-sap-error-resolution-advisor-ai-powered-troubleshooting-right/ba-p/14541948",
+            "author": "DINESHKUMAR_",
+            "date_published": "2026-12-15",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ]
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "SAP Business Data Cloud: Behind the Scenes of the Certification Pilot with Syntax",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-business-data-cloud-behind-the-scenes-of-the-certification-pilot-with/ba-p/14536994",
+            "author": "Christine13",
+            "date_published": "2026-12-15",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAP Business Data Cloud and Datasphere News in November",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/sap-business-data-cloud-and-datasphere-news-in-november/ba-p/14541302",
+            "author": "kpsauer",
+            "date_published": "2026-12-15",
+            "matching_tags": [
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "tue-2026-12-15",
     "weekday": "Tuesday",
     "iso": "2026-12-15",
