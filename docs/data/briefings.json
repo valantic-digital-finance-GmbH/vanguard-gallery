@@ -1,5 +1,81 @@
 [
   {
+    "id": "thu-2026-12-17",
+    "weekday": "Thursday",
+    "iso": "2026-12-17",
+    "full": "Dec 17, 2026",
+    "title": "4 new SAP blog posts today.",
+    "preview": "4 new SAP blog posts today.",
+    "reads": "16 min",
+    "posts": 4,
+    "tags": [
+      "Business AI",
+      "Datasphere"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "SAP Signavio is a Leader in the SPARK Matrix™: Process Mining, 2026, 4th year in a row.",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-signavio-is-a-leader-in-the-spark-matrix-process-mining-2026-4th-year/ba-p/14543378",
+            "author": "Jelisaveta_Nikolic",
+            "date_published": "2026-12-16",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Physical AI integration with Context & Reason capabilities of SAP Business AI Platform",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/physical-ai-integration-with-context-amp-reason-capabilities-of-sap/ba-p/14543226",
+            "author": "Vitaliy-R",
+            "date_published": "2026-12-16",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Agentic AI on BTP: Your Agents in SAP Joule Work",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/agentic-ai-on-btp-your-agents-in-sap-joule-work/ba-p/14543665",
+            "author": "WouterLemaire",
+            "date_published": "2026-12-16",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": [
+          {
+            "title": "One Use Case, Three Ways to Build a Joule Agent – Part 2: A pro-code agent via A2A",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/one-use-case-three-ways-to-build-a-joule-agent-part-2-a-pro-code-agent-via/ba-p/14540427",
+            "author": "_Toni_Lippmann",
+            "date_published": "2026-12-16",
+            "matching_tags": [
+              "SAP Business AI",
+              "SAP Datasphere"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "wed-2026-12-16",
     "weekday": "Wednesday",
     "iso": "2026-12-16",
