@@ -1,5 +1,42 @@
 [
   {
+    "id": "fri-2026-12-18",
+    "weekday": "Friday",
+    "iso": "2026-12-18",
+    "full": "Dec 18, 2026",
+    "title": "1 new SAP blog posts today.",
+    "preview": "1 new SAP blog posts today.",
+    "reads": "5 min",
+    "posts": 1,
+    "tags": [
+      "Business AI"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "January Expert-guided Implementation Sessions: Joule, Agentic AI and SAP Build",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/january-expert-guided-implementation-sessions-joule-agentic-ai-and-sap/ba-p/14543790",
+            "author": "CarolZhang",
+            "date_published": "2026-12-17",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "thu-2026-12-17",
     "weekday": "Thursday",
     "iso": "2026-12-17",
