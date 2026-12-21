@@ -1,5 +1,58 @@
 [
   {
+    "id": "mon-2026-12-21",
+    "weekday": "Monday",
+    "iso": "2026-12-21",
+    "full": "Dec 21, 2026",
+    "title": "2 new SAP blog posts today.",
+    "preview": "2 new SAP blog posts today.",
+    "reads": "10 min",
+    "posts": 2,
+    "tags": [
+      "Business AI",
+      "Datasphere",
+      "Business Data Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Extending SAP-Standard Joule Agents: An Introduction to Agent Extensibility",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/extending-sap-standard-joule-agents-an-introduction-to-agent-extensibility/ba-p/14545167",
+            "author": "Chandrashekar_Upadrasta",
+            "date_published": "2026-12-19",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "SAPのマスタデータ管理戦略の進化 ; SAP Reltioが実現する新たな価値",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap%E3%81%AE%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BF%E7%AE%A1%E7%90%86%E6%88%A6%E7%95%A5%E3%81%AE%E9%80%B2%E5%8C%96-sap-reltio%E3%81%8C%E5%AE%9F%E7%8F%BE%E3%81%99%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E4%BE%A1%E5%80%A4/ba-p/14544528",
+            "author": "yureshino",
+            "date_published": "2026-12-18",
+            "matching_tags": [
+              "SAP Business AI",
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "fri-2026-12-18",
     "weekday": "Friday",
     "iso": "2026-12-18",
