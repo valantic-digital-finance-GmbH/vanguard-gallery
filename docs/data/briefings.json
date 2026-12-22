@@ -1,5 +1,114 @@
 [
   {
+    "id": "tue-2026-12-22",
+    "weekday": "Tuesday",
+    "iso": "2026-12-22",
+    "full": "Dec 22, 2026",
+    "title": "5 new SAP blog posts today.",
+    "preview": "5 new SAP blog posts today.",
+    "reads": "21 min",
+    "posts": 5,
+    "tags": [
+      "Business AI",
+      "Business Data Cloud",
+      "Analytics Cloud",
+      "SAC Planning"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Meet the new SAP Joule for Consultants experience",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/meet-the-new-sap-joule-for-consultants-experience/ba-p/14545995",
+            "author": "Shreyam_DuttaGupta",
+            "date_published": "2026-12-21",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Design the Exit: What Happens the Day You Switch Joule Off",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/design-the-exit-what-happens-the-day-you-switch-joule-off/ba-p/14545188",
+            "author": "nishansap",
+            "date_published": "2026-12-21",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          },
+          {
+            "title": "Calling a Joule Agent from watsonx Orchestrate with SAP Agent Gateway and A2A",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/calling-a-joule-agent-from-watsonx-orchestrate-with-sap-agent-gateway-and/ba-p/14544460",
+            "author": "jdtrivedi",
+            "date_published": "2026-12-21",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "Event-Driven Architecture for the Autonomous Enterprise: Webinar Questions Answered",
+            "url": "https://community.sap.com/t5/data-and-ai-professionals-blog-posts/event-driven-architecture-for-the-autonomous-enterprise-webinar-questions/ba-p/14545940",
+            "author": "Daniel_Dukes",
+            "date_published": "2026-12-21",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "data-professionalsblog-board",
+            "board_name": "Data Professionals Blog posts"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "SAC Editable Table Widget: Design, Configuration, and Planning Model Writeback",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sac-editable-table-widget-design-configuration-and-planning-model-writeback/ba-p/14545191",
+            "author": "henry_goodenough",
+            "date_published": "2026-12-21",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Analytics Cloud for planning"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "mon-2026-12-21",
     "weekday": "Monday",
     "iso": "2026-12-21",
