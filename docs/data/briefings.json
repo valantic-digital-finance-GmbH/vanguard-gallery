@@ -1,5 +1,44 @@
 [
   {
+    "id": "wed-2026-12-23",
+    "weekday": "Wednesday",
+    "iso": "2026-12-23",
+    "full": "Dec 23, 2026",
+    "title": "1 new SAP blog posts today.",
+    "preview": "1 new SAP blog posts today.",
+    "reads": "1 min",
+    "posts": 1,
+    "tags": [
+      "Analytics Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "One SAC tenant for DEV, TEST and PROD: what breaks and how to mitigate it",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/one-sac-tenant-for-dev-test-and-prod-what-breaks-and-how-to-mitigate-it/ba-p/14546958",
+            "author": "PacoGiner",
+            "date_published": "2026-12-22",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "tue-2026-12-22",
     "weekday": "Tuesday",
     "iso": "2026-12-22",
