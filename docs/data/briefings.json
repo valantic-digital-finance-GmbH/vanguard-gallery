@@ -1,5 +1,77 @@
 [
   {
+    "id": "thu-2026-12-24",
+    "weekday": "Thursday",
+    "iso": "2026-12-24",
+    "full": "Dec 24, 2026",
+    "title": "3 new SAP blog posts today.",
+    "preview": "3 new SAP blog posts today.",
+    "reads": "7 min",
+    "posts": 3,
+    "tags": [
+      "Datasphere",
+      "Business AI"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "One Use Case, Three Ways to Build a Joule Agent – Part 3: The new Joule Studio",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/one-use-case-three-ways-to-build-a-joule-agent-part-3-the-new-joule-studio/ba-p/14545491",
+            "author": "Katharina_Markon",
+            "date_published": "2026-12-23",
+            "matching_tags": [
+              "SAP Business AI",
+              "SAP Datasphere"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "SAP ECC and SAP Datasphere: Data Integration Without SLT — Federation, Replication  in 2026",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-ecc-and-sap-datasphere-data-integration-without-slt-federation/ba-p/14547295",
+            "author": "raphael_walter",
+            "date_published": "2026-12-23",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Whose permissions does your AI platform use? SAP Datasphere, nuwacom and MCP – three ways tested",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/whose-permissions-does-your-ai-platform-use-sap-datasphere-nuwacom-and-mcp/ba-p/14547222",
+            "author": "Sebastian_Bock",
+            "date_published": "2026-12-23",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "wed-2026-12-23",
     "weekday": "Wednesday",
     "iso": "2026-12-23",
