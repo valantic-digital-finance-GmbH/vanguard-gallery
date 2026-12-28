@@ -1,5 +1,140 @@
 [
   {
+    "id": "mon-2026-12-28",
+    "iso": "2026-12-28",
+    "full": "28 December 2026",
+    "period": "2026-12-21 – 2026-12-27",
+    "title": "12 changes across 2 products",
+    "preview": "SAP Analytics Cloud: 1 item slipped to Q1 2027, 3 items added. SAP Business Data Cloud: 3 items slipped, 5 items added",
+    "total_changes": 12,
+    "products_with_changes": [
+      "SAP Analytics Cloud",
+      "SAP Business Data Cloud"
+    ],
+    "sections": [
+      {
+        "slug": "sap-analytics-cloud",
+        "name": "SAP Analytics Cloud",
+        "slipped": [
+          {
+            "id": "AB9C05593792499FB85AF352167A3F7D",
+            "title": "CSS Styling Support for AI-Assisted Story Code Generation",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=AB9C05593792499FB85AF352167A3F7D"
+          }
+        ],
+        "pulled_forward": [],
+        "added": [
+          {
+            "id": "8ED36E99EBD8411CBF5CA02E4172FE82",
+            "title": "Aligned default functionality with optional parameter for cell highlighting during script refresh",
+            "capability": "Dashboard Design",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=8ED36E99EBD8411CBF5CA02E4172FE82"
+          },
+          {
+            "id": "1EC3C480BC694696B7352DFEAF2F76D6",
+            "title": "Configurable change and lock indicators for the planning table",
+            "capability": "Dashboard Design",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=1EC3C480BC694696B7352DFEAF2F76D6"
+          },
+          {
+            "id": "88F00D4FEC4E4F3D9D9A534B931354B1",
+            "title": "New table experience with automatic switch",
+            "capability": "Dashboard Design",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=88F00D4FEC4E4F3D9D9A534B931354B1"
+          }
+        ],
+        "deleted": []
+      },
+      {
+        "slug": "sap-business-data-cloud",
+        "name": "SAP Business Data Cloud",
+        "slipped": [
+          {
+            "id": "AB9C05593792499FB85AF352167A3F7D",
+            "title": "CSS Styling Support for AI-Assisted Story Code Generation",
+            "capability": "AI for Planning and Analytics",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=AB9C05593792499FB85AF352167A3F7D"
+          },
+          {
+            "id": "DB9C27ACB50C1FD086F75D40F2432DD2",
+            "title": "Finance Intelligence: SAP Green Ledger",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=DB9C27ACB50C1FD086F75D40F2432DD2"
+          },
+          {
+            "id": "329112DE33634C608CD26B31BF000F3A",
+            "title": "Retail Intelligence: order management system (OMS) sales orders",
+            "capability": "Data Product Management",
+            "old_quarter": "Q4 2026",
+            "new_quarter": "Q1 2027",
+            "direction": "forward",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=329112DE33634C608CD26B31BF000F3A"
+          }
+        ],
+        "pulled_forward": [],
+        "added": [
+          {
+            "id": "8ED36E99EBD8411CBF5CA02E4172FE82",
+            "title": "Aligned default functionality with optional parameter for cell highlighting during script refresh",
+            "capability": "Dashboard Design",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=8ED36E99EBD8411CBF5CA02E4172FE82"
+          },
+          {
+            "id": "1EC3C480BC694696B7352DFEAF2F76D6",
+            "title": "Configurable change and lock indicators for the planning table",
+            "capability": "Dashboard Design",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=1EC3C480BC694696B7352DFEAF2F76D6"
+          },
+          {
+            "id": "88F00D4FEC4E4F3D9D9A534B931354B1",
+            "title": "New table experience with automatic switch",
+            "capability": "Dashboard Design",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=88F00D4FEC4E4F3D9D9A534B931354B1"
+          },
+          {
+            "id": "2BC314D596394246AE9C2F1323BED517",
+            "title": "Private connectivity for data replication between SAP S/4HANA Cloud, private edition, and SAP Business Data Cloud using AWS PrivateLink",
+            "capability": "Data Privacy Management",
+            "quarter": "Q4 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=2BC314D596394246AE9C2F1323BED517"
+          },
+          {
+            "id": "BF9BB875FA2B44F3841860A0D5579C5C",
+            "title": "Transport Support for Shared Local Table (Files)",
+            "capability": "Data and Analytics Administration",
+            "quarter": "Q1 2027",
+            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=BF9BB875FA2B44F3841860A0D5579C5C"
+          }
+        ],
+        "deleted": []
+      },
+      {
+        "slug": "sap-datasphere",
+        "name": "SAP Datasphere",
+        "slipped": [],
+        "pulled_forward": [],
+        "added": [],
+        "deleted": []
+      }
+    ]
+  },
+  {
     "id": "mon-2026-12-21",
     "iso": "2026-12-21",
     "full": "21 December 2026",
@@ -1585,300 +1720,6 @@
             "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=7F9F136673CD4976B0DADFE11F2BDC4F"
           }
         ]
-      }
-    ]
-  },
-  {
-    "id": "mon-2026-09-28",
-    "iso": "2026-09-28",
-    "full": "28 September 2026",
-    "period": "2026-09-21 – 2026-09-27",
-    "title": "35 changes across 3 products",
-    "preview": "SAP Analytics Cloud: 11 items added. SAP Business Data Cloud: 2 items slipped, 13 items added, 2 items deleted. SAP Datasphere: 1 item slipped to Q1 2027, 6 items added",
-    "total_changes": 35,
-    "products_with_changes": [
-      "SAP Analytics Cloud",
-      "SAP Business Data Cloud",
-      "SAP Datasphere"
-    ],
-    "sections": [
-      {
-        "slug": "sap-analytics-cloud",
-        "name": "SAP Analytics Cloud",
-        "slipped": [],
-        "added": [
-          {
-            "id": "9E387291E8D84846B801B9E30A8373B7",
-            "title": "Seamless planning with SAP Datasphere: task chain operator",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=9E387291E8D84846B801B9E30A8373B7"
-          },
-          {
-            "id": "BD6C6B4F9B464A9492500A21D59C45BF",
-            "title": "Support-related booked option for dimensions",
-            "quarter": "Q1 2027",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=BD6C6B4F9B464A9492500A21D59C45BF"
-          },
-          {
-            "id": "24A1DBB945AC4553A2D88455C8D26D42",
-            "title": "Enable SAP Analytics Cloud Excel add-in support for workspaces  ",
-            "quarter": "Q4 2026",
-            "capability": "Office Suite Integration",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=24A1DBB945AC4553A2D88455C8D26D42"
-          },
-          {
-            "id": "6375947242FE4697BD960A4D1B480EF8",
-            "title": "Navigation from public dimension to job monitor",
-            "quarter": "Q4 2026",
-            "capability": "Data Design and Modelling",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=6375947242FE4697BD960A4D1B480EF8"
-          },
-          {
-            "id": "146BB81487F74A6FACF349C2404DCD19",
-            "title": "Support current time in date difference calculations for null values",
-            "quarter": "Q4 2026",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=146BB81487F74A6FACF349C2404DCD19"
-          },
-          {
-            "id": "6DB7F326A72B4DB0857F90E04D55FFF5",
-            "title": "Support flat presentation selection for restricted measures",
-            "quarter": "Q4 2026",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=6DB7F326A72B4DB0857F90E04D55FFF5"
-          },
-          {
-            "id": "AB63CB5E448847A08144A4BCBCFE5EAD",
-            "title": "Support for dynamic story filters and script variables",
-            "quarter": "Q4 2026",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=AB63CB5E448847A08144A4BCBCFE5EAD"
-          },
-          {
-            "id": "805943BD93294E4BA41253093C2E2AE6",
-            "title": "Drag and drop reordering of measures in the builder and quick builder (BW live)",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=805943BD93294E4BA41253093C2E2AE6"
-          },
-          {
-            "id": "87E2B20A367F4CFA83C5F265F3418DF3",
-            "title": "Enhanced Metric Creation and Management in My Metrics",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=87E2B20A367F4CFA83C5F265F3418DF3"
-          },
-          {
-            "id": "74C0D1D6D7A545269EDB26CC03298E5B",
-            "title": "Quick builder panel scripting control to enable auto-scroll behavior",
-            "quarter": "Q1 2027",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=74C0D1D6D7A545269EDB26CC03298E5B"
-          },
-          {
-            "id": "44641A6C376545CD9D52964D06471D90",
-            "title": "Variable prompt enhancements upon workbook reopening",
-            "quarter": "Q4 2026",
-            "capability": "Office Suite Integration",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=67838200100800006884&range=CURRENT-LAST#;INNO=44641A6C376545CD9D52964D06471D90"
-          }
-        ],
-        "deleted": []
-      },
-      {
-        "slug": "sap-business-data-cloud",
-        "name": "SAP Business Data Cloud",
-        "slipped": [
-          {
-            "id": "2F9E8060E8181EDFA4BDAEAD205D1449",
-            "title": "Data center availability for SAP Business Data Cloud in the United Arab Emirates on SAP infrastructure",
-            "old_quarter": "Q3 2026",
-            "new_quarter": "Q4 2026",
-            "direction": "forward",
-            "capability": "Data Center Availability",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=2F9E8060E8181EDFA4BDAEAD205D1449"
-          },
-          {
-            "id": "6BAC43E496D11EEFA4BD574559C880F9",
-            "title": "Data center availability for SAP Business Data Cloud on SAP infrastructure in Germany (Frankfurt)",
-            "old_quarter": "Q3 2026",
-            "new_quarter": "Q4 2026",
-            "direction": "forward",
-            "capability": "Data Center Availability",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=6BAC43E496D11EEFA4BD574559C880F9"
-          }
-        ],
-        "added": [
-          {
-            "id": "9E387291E8D84846B801B9E30A8373B7",
-            "title": "Seamless planning with SAP Datasphere: task chain operator",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=9E387291E8D84846B801B9E30A8373B7"
-          },
-          {
-            "id": "094A9007A0AA46F9BF76458294983A21",
-            "title": "Support SharePoint connection as source for replication flows during initial load",
-            "quarter": "Q4 2026",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=094A9007A0AA46F9BF76458294983A21"
-          },
-          {
-            "id": "6BACD38E435B41BF96D0AFB0563D22C8",
-            "title": "Support delta loads with MySQL as source using datasphere replication flows",
-            "quarter": "Q4 2026",
-            "capability": "Other",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=6BACD38E435B41BF96D0AFB0563D22C8"
-          },
-          {
-            "id": "BD6C6B4F9B464A9492500A21D59C45BF",
-            "title": "Support-related booked option for dimensions",
-            "quarter": "Q1 2027",
-            "capability": "Dashboard Design",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=BD6C6B4F9B464A9492500A21D59C45BF"
-          },
-          {
-            "id": "24A1DBB945AC4553A2D88455C8D26D42",
-            "title": "Enable SAP Analytics Cloud Excel add-in support for workspaces  ",
-            "quarter": "Q4 2026",
-            "capability": "Office Suite Integration",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=24A1DBB945AC4553A2D88455C8D26D42"
-          },
-          {
-            "id": "27D4BC7308D81EDE83DEF951C0F23A28",
-            "title": "Enriching data products with catalog metadata",
-            "quarter": "Q1 2027",
-            "capability": "Data Marketplace Management",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=27D4BC7308D81EDE83DEF951C0F23A28"
-          },
-          {
-            "id": "969959A0D2CE4C5CA9448BA6A1E19657",
-            "title": "Support Amazon Redshift connection as a source in replication flows",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=969959A0D2CE4C5CA9448BA6A1E19657"
-          },
-          {
-            "id": "32EF7FE7A0D44A7A88D69BFA4429A6CE",
-            "title": "Custom Python module support for Transformation Flow (Spark)",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=32EF7FE7A0D44A7A88D69BFA4429A6CE"
-          },
-          {
-            "id": "805943BD93294E4BA41253093C2E2AE6",
-            "title": "Drag and drop reordering of measures in the builder and quick builder (BW live)",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=805943BD93294E4BA41253093C2E2AE6"
-          },
-          {
-            "id": "87E2B20A367F4CFA83C5F265F3418DF3",
-            "title": "Enhanced Metric Creation and Management in My Metrics",
-            "quarter": "Q4 2026",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=87E2B20A367F4CFA83C5F265F3418DF3"
-          },
-          {
-            "id": "1C845E8DD85F403583C55763FCFA6D72",
-            "title": "Enhanced flexibility in Python operator for Transformation Flow (Spark)",
-            "quarter": "Q4 2026",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=1C845E8DD85F403583C55763FCFA6D72"
-          },
-          {
-            "id": "74C0D1D6D7A545269EDB26CC03298E5B",
-            "title": "Quick builder panel scripting control to enable auto-scroll behavior",
-            "quarter": "Q1 2027",
-            "capability": "Enterprise Reporting",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=74C0D1D6D7A545269EDB26CC03298E5B"
-          },
-          {
-            "id": "44641A6C376545CD9D52964D06471D90",
-            "title": "Variable prompt enhancements upon workbook reopening",
-            "quarter": "Q4 2026",
-            "capability": "Office Suite Integration",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=44641A6C376545CD9D52964D06471D90"
-          }
-        ],
-        "deleted": [
-          {
-            "id": "1D57231EA3FF1FD086F753000E86CEA9",
-            "title": "Cloud ERP Intelligence & Finance Intelligence: SAP Sustainability Control Tower",
-            "quarter": "Q3 2026",
-            "capability": "Data Product Management",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=1D57231EA3FF1FD086F753000E86CEA9"
-          },
-          {
-            "id": "01DD7775C9D61FD086F746D0EE3697BD",
-            "title": "Cloud ERP Intelligence & Finance Intelligence: SAP Sustainability Footprint Management",
-            "quarter": "Q3 2026",
-            "capability": "Data Product Management",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800004851&range=CURRENT-LAST#;INNO=01DD7775C9D61FD086F746D0EE3697BD"
-          }
-        ]
-      },
-      {
-        "slug": "sap-datasphere",
-        "name": "SAP Datasphere",
-        "slipped": [
-          {
-            "id": "27D4BC7308D81EDE83DEF951C0F23A28",
-            "title": "Enriching data products with catalog metadata",
-            "old_quarter": "Q3 2026",
-            "new_quarter": "Q1 2027",
-            "direction": "forward",
-            "capability": "Data Marketplace Management",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=27D4BC7308D81EDE83DEF951C0F23A28"
-          }
-        ],
-        "added": [
-          {
-            "id": "9E387291E8D84846B801B9E30A8373B7",
-            "title": "Seamless planning with SAP Datasphere: task chain operator",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=9E387291E8D84846B801B9E30A8373B7"
-          },
-          {
-            "id": "094A9007A0AA46F9BF76458294983A21",
-            "title": "Support SharePoint connection as source for replication flows during initial load",
-            "quarter": "Q4 2026",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=094A9007A0AA46F9BF76458294983A21"
-          },
-          {
-            "id": "6BACD38E435B41BF96D0AFB0563D22C8",
-            "title": "Support delta loads with MySQL as source using datasphere replication flows",
-            "quarter": "Q4 2026",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=6BACD38E435B41BF96D0AFB0563D22C8"
-          },
-          {
-            "id": "969959A0D2CE4C5CA9448BA6A1E19657",
-            "title": "Support Amazon Redshift connection as a source in replication flows",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=969959A0D2CE4C5CA9448BA6A1E19657"
-          },
-          {
-            "id": "32EF7FE7A0D44A7A88D69BFA4429A6CE",
-            "title": "Custom Python module support for Transformation Flow (Spark)",
-            "quarter": "Q1 2027",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=32EF7FE7A0D44A7A88D69BFA4429A6CE"
-          },
-          {
-            "id": "1C845E8DD85F403583C55763FCFA6D72",
-            "title": "Enhanced flexibility in Python operator for Transformation Flow (Spark)",
-            "quarter": "Q4 2026",
-            "capability": "Data Replication and ETL",
-            "url": "https://roadmaps.sap.com/board?PRODUCT=73555000100800002141&range=CURRENT-LAST#;INNO=1C845E8DD85F403583C55763FCFA6D72"
-          }
-        ],
-        "deleted": []
       }
     ]
   }
