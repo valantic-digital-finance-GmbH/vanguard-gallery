@@ -1,5 +1,78 @@
 [
   {
+    "id": "tue-2026-12-29",
+    "weekday": "Tuesday",
+    "iso": "2026-12-29",
+    "full": "Dec 29, 2026",
+    "title": "3 new SAP blog posts today.",
+    "preview": "3 new SAP blog posts today.",
+    "reads": "3 min",
+    "posts": 3,
+    "tags": [
+      "Business AI",
+      "Analytics Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "How to Enable and Use User Level Analytics in SAP Joule for Consultants (new UI)",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-enable-and-use-user-level-analytics-in-sap-joule-for-consultants-new/ba-p/14548275",
+            "author": "YihsuanLin",
+            "date_published": "2026-12-28",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          },
+          {
+            "title": "Inside AI Agent Evaluation in Joule Studio",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/inside-ai-agent-evaluation-in-joule-studio/ba-p/14548235",
+            "author": "Archana",
+            "date_published": "2026-12-28",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Analytics Cloud",
+        "tags": [
+          "SAP Analytics Cloud",
+          "SAP Analytics Cloud for planning",
+          "SAP Analytics Cloud, data modeling"
+        ],
+        "top": [
+          {
+            "title": "Controlling Measure Values with Million, Thousands & Default Radio Buttons in SAP Analytics Cloud",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/controlling-measure-values-with-million-thousands-amp-default-radio-buttons/ba-p/14547666",
+            "author": "saikat_pal5",
+            "date_published": "2026-12-28",
+            "matching_tags": [
+              "SAP Analytics Cloud"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "mon-2026-12-28",
     "weekday": "Monday",
     "iso": "2026-12-28",
