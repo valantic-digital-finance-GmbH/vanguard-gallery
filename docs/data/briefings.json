@@ -1,5 +1,64 @@
 [
   {
+    "id": "wed-2026-12-30",
+    "weekday": "Wednesday",
+    "iso": "2026-12-30",
+    "full": "Dec 30, 2026",
+    "title": "2 new SAP blog posts today.",
+    "preview": "2 new SAP blog posts today.",
+    "reads": "10 min",
+    "posts": 2,
+    "tags": [
+      "Datasphere",
+      "Business AI"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Architecting the Agentic Enterprise with SAP Business AI Platform (BAIP), SAP Core & Cloud Solutions",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/architecting-the-agentic-enterprise-with-sap-business-ai-platform-baip-sap/ba-p/14548840",
+            "author": "thorsten-duevelmeyer",
+            "date_published": "2026-12-29",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Datasphere",
+        "tags": [
+          "SAP Datasphere"
+        ],
+        "top": [
+          {
+            "title": "SAP Datasphere to On-Premise SAP HANA via Cloud Connector: A Sanitized Troubleshooting Example",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-datasphere-to-on-premise-sap-hana-via-cloud-connector-a-sanitized/ba-p/14548709",
+            "author": "henry_goodenough",
+            "date_published": "2026-12-29",
+            "matching_tags": [
+              "SAP Datasphere"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "tue-2026-12-29",
     "weekday": "Tuesday",
     "iso": "2026-12-29",
