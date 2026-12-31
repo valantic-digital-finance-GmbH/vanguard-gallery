@@ -1,5 +1,46 @@
 [
   {
+    "id": "thu-2026-12-31",
+    "weekday": "Thursday",
+    "iso": "2026-12-31",
+    "full": "Dec 31, 2026",
+    "title": "1 new SAP blog posts today.",
+    "preview": "1 new SAP blog posts today.",
+    "reads": "1 min",
+    "posts": 1,
+    "tags": [
+      "Analytics Cloud",
+      "Datasphere",
+      "Business Data Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "Rewiring for SAP Datasphere to SAP Business Data Cloud (BDC)",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/rewiring-for-sap-datasphere-to-sap-business-data-cloud-bdc/ba-p/14548567",
+            "author": "FernandaFroelich",
+            "date_published": "2026-12-30",
+            "matching_tags": [
+              "SAP Analytics Cloud",
+              "SAP Datasphere",
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 1,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "wed-2026-12-30",
     "weekday": "Wednesday",
     "iso": "2026-12-30",
