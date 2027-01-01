@@ -1,5 +1,64 @@
 [
   {
+    "id": "fri-2027-01-01",
+    "weekday": "Friday",
+    "iso": "2027-01-01",
+    "full": "Jan 1, 2027",
+    "title": "2 new SAP blog posts today.",
+    "preview": "2 new SAP blog posts today.",
+    "reads": "10 min",
+    "posts": 2,
+    "tags": [
+      "Business AI",
+      "Business Data Cloud"
+    ],
+    "highlights": [],
+    "sections": [
+      {
+        "name": "SAP Business AI",
+        "tags": [
+          "SAP Business AI"
+        ],
+        "top": [
+          {
+            "title": "Building a Cart Abandonment Prediction Model in SAP Commerce Cloud with SAP Joule and ML",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/building-a-cart-abandonment-prediction-model-in-sap-commerce-cloud-with-sap/ba-p/14550681",
+            "author": "Pradeeppai",
+            "date_published": "2027-01-01",
+            "matching_tags": [
+              "SAP Business AI"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-sap",
+            "board_name": "Technology Blogs by SAP"
+          }
+        ],
+        "rest": []
+      },
+      {
+        "name": "SAP Business Data Cloud",
+        "tags": [
+          "SAP Business Data Cloud"
+        ],
+        "top": [
+          {
+            "title": "SAP Business Data Cloud and Databricks: Understanding Zero-Copy Data Sharing Using Delta Sharing",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-business-data-cloud-and-databricks-understanding-zero-copy-data-sharing/ba-p/14550632",
+            "author": "sraji2486",
+            "date_published": "2026-12-31",
+            "matching_tags": [
+              "SAP Business Data Cloud"
+            ],
+            "minutes": 5,
+            "board_id": "technology-blog-members",
+            "board_name": "Technology Blog Posts by Members"
+          }
+        ],
+        "rest": []
+      }
+    ]
+  },
+  {
     "id": "thu-2026-12-31",
     "weekday": "Thursday",
     "iso": "2026-12-31",
